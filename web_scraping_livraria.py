@@ -33,7 +33,7 @@ for artigo in extracao.find_all('article', class_='product_pod'):
     # Conta o número de livros
     contar_livros +=1
 
-# Exibir o catálogo
+# Exibe o catálogo
 for livro in catalogo:
     print(livro)
 
