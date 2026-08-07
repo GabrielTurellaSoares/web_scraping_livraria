@@ -30,7 +30,7 @@ for artigo in extracao.find_all('article', class_='product_pod'):
     # Adiciona o livro ao catálogo
     catalogo.append(livro)
 
-    # Conta os número de livros
+    # Conta o número de livros
     contar_livros +=1
 
 # Exibir o catálogo
